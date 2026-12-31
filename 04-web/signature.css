@@ -1,0 +1,12 @@
+@font-face{font-family:Barlow;font-weight:400;font-style:normal;font-display:swap;src:url("./fonts/barlow-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:Barlow;font-weight:600;font-style:normal;font-display:swap;src:url("./fonts/barlow-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:Barlow;font-weight:700;font-style:italic;font-display:swap;src:url("./fonts/barlow-latin-700-italic.woff2") format("woff2")}
+@font-face{font-family:Barlow;font-weight:800;font-style:italic;font-display:swap;src:url("./fonts/barlow-latin-800-italic.woff2") format("woff2")}
+:root {
+  --renegade-blue: #1f76e9;
+  --renegade-ink: #14161c;
+  --renegade-frost: #f2f4f8;
+  --renegade-muted: #a8aebb;
+  --renegade-type: Barlow, sans-serif;
+  --renegade-slant: -12deg;
+}
