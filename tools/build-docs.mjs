@@ -58,7 +58,7 @@ const twoTone = [['two-tone', 'Two tone', '', 'Dark backgrounds']];
 const community = [
     ['discord-avatar', 'Discord server icon', 'Also fits any round avatar'],
     ['discord-banner', 'Discord banner', 'Server banner, invite splash, announcements'],
-    ['fivem-banner', 'FiveM server list banner', 'banner_detail'],
+    ['fivem-banner', 'FiveM server list banner', ''],
     ['fivem-icon', 'FiveM server icon', ''],
     ['twitch-profile', 'Twitch profile banner', ''],
     ['youtube-channel', 'YouTube channel banner', 'Name kept centered for narrow screens'],
@@ -214,15 +214,6 @@ ${table(
 <section id="community">
 <h2>Discord, FiveM and social</h2>
 ${grid(community.map(([file, title, note]) => card({ art: `02-community/${file}.png`, title, note, files: [`02-community/${file}.png`] })), 'wide')}
-<h3>Discord</h3>
-<ul>
-<li>Open <b>Server Settings</b>, then upload <code>discord-avatar.png</code> as the server icon.</li>
-<li>Upload <code>discord-banner.png</code> as the server banner or invite background. Which of those are available depends on the server's boost level.</li>
-</ul>
-<h3>FiveM</h3>
-<p>Add the banner to <code>server.cfg</code>. FiveM asks for a 73:8 image, at least 1825 × 200, and recommends 2560 × 280, which is what this file is.</p>
-${code(`sets banner_detail "${site}/02-community/fivem-banner.png"`)}
-<p>Set the server icon through the <a href="https://portal.cfx.re">Cfx.re Portal</a>. The older <code>load_server_icon</code> and <code>banner_connecting</code> settings are deprecated. See the <a href="https://docs.fivem.net/docs/server-manual/server-commands/">FiveM server commands</a>.</p>
 </section>
 
 <section id="stream">
